@@ -1,41 +1,59 @@
-# HRMS Portal
+# HRMS – Human Resource Management System
 
-A frontend-only Human Resource Management System built with React, Vite, React Router and Ant Design. The current demo stores accounts and HR records in the browser's `localStorage`; it does not use a backend or database.
+A frontend-based Human Resource Management System built using React.js.
 
-## Requirements
+## Features
 
-- Node.js 20.19+ or 22.12+
-- npm
+- Admin and Employee Login
+- Employee Management
+- Attendance Management
+- Leave Management
+- Employee Dashboard
+- Reports and Data Export
+- Employee Profile Management
+- Theme Customization
+- Local Storage Data Management
 
-## Run locally
+## Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- Ant Design
+- React Router
+- CSS
+- Local Storage
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/poomathim/HRMS-React-Project.git
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite.
-
-## Quality checks
+## Production Build
 
 ```bash
-npm run lint
 npm run build
 ```
 
-## Demo admin login
+## Developer
 
-- Email: `admin@example.com`
-- Password: `Admin@123`
+Poomathi Mariyappan
 
-The password-recovery flow is demo-only. Use OTP `123456`; no email/SMS service is connected.
+## Project Type
 
-## Main modules
-
-- Admin: Dashboard, Employees, Attendance, Leave Management, Reports, Settings
-- Employee: Dashboard, Profile, Attendance, Apply Leave, Leave History, Settings
-- Shared: role-protected routes, layouts, theme preferences, local browser storage
-
-## Important limitations
-
-This project is a frontend demonstration, not a production HRMS. Passwords and records are stored in browser `localStorage` and are not securely protected. A real deployment needs a backend API, database, server-side authentication, password hashing, authorization checks, and a real OTP/email provider.
+Frontend-only application. Data is stored in browser Local Storage.
