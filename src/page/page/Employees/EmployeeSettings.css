@@ -1,0 +1,75 @@
+
+.employee-settings-page {
+  min-height: 100%;
+  padding: 24px;
+  background: var(--page-bg);
+}
+
+.employee-settings-header {
+  margin-bottom: 24px;
+}
+
+.employee-settings-header h3 {
+  margin-bottom: 6px;
+  color: var(--text-color);
+}
+
+.employee-settings-card {
+  height: 100%;
+  border-radius: 12px;
+  background: var(--card-bg);
+}
+
+.settings-card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.settings-card-title h4 {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.employee-account-details {
+  margin-top: 20px;
+}
+
+.settings-info-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.settings-info-note .anticon {
+  color: var(--primary-color);
+}
+
+.employee-password-form {
+  margin-top: 24px;
+}
+
+.employee-password-form .ant-form-item-label label {
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.change-password-btn {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.change-password-btn:hover {
+  background: var(--hover-color) !important;
+  border-color: var(--hover-color) !important;
+}
+
+@media (max-width: 576px) {
+  .employee-settings-page {
+    padding: 14px;
+  }
+}

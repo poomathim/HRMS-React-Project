@@ -1,0 +1,87 @@
+
+.employee-attendance {
+  padding: 24px;
+  min-height: 100vh;
+  background: var(--page-bg);
+}
+
+.attendance-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.attendance-page-header h2 {
+  color: var(--text-color);
+  margin-bottom: 6px;
+}
+
+.checkin-card,
+.attendance-stat-card,
+.attendance-history-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.checkin-details {
+  margin: 24px 0;
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background: var(--page-bg);
+  border-radius: 10px;
+}
+
+.time-box .anticon {
+  font-size: 22px;
+  color: #0F766E;
+}
+
+.time-box h3 {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.checkin-button {
+  background: #0F766E;
+}
+
+.checkin-button:hover {
+  background: #115E59 !important;
+}
+
+.attendance-success {
+  margin-top: 20px;
+  color: #0F766E;
+  font-weight: 600;
+}
+
+.attendance-statistics {
+  margin-bottom: 8px;
+}
+
+.attendance-history-card .ant-card-head-title {
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .employee-attendance {
+    padding: 14px;
+  }
+
+  .attendance-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .checkin-card .ant-card-body {
+    padding: 16px;
+  }
+}

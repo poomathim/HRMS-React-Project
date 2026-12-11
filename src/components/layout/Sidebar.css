@@ -1,0 +1,83 @@
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  overflow-y: auto;
+  z-index: 1001;
+  transition: transform 0.3s ease;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.sidebar-logo {
+  width: 100%;
+  min-height: 90px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.sidebar-logo h2 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sidebar-logo p {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.sidebar-menu {
+  flex: 1;
+  width: 100%;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border-inline-end: none !important;
+}
+
+.sidebar-menu.ant-menu-inline {
+  border-inline-end: none !important;
+}
+
+.sidebar-menu .ant-menu-item {
+  width: 100%;
+  height: 46px;
+  line-height: 46px;
+  margin: 5px 0;
+  padding-inline: 12px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.sidebar-menu .ant-menu-item-selected {
+  color: #FFFFFF !important;
+}
+
+.sidebar-menu .ant-menu-item:hover {
+  color: #FFFFFF !important;
+}
+
+.sidebar-menu .ant-menu-item .ant-menu-item-icon {
+  font-size: 17px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+}

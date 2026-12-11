@@ -1,0 +1,35 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+.auth-title {
+  margin-bottom: 24px;
+  text-align: center;
+  color: #1e293b;
+}
+
+.auth-card .ant-input,
+.auth-card .ant-input-password,
+.auth-card .ant-btn {
+  min-height: 42px;
+  border-radius: 8px;
+}
+
+.auth-card .ant-btn-primary,
+.auth-card .auth-button {
+  width: 100%;
+}
